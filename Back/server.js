@@ -7,7 +7,12 @@ const authRoutes = require("./routes/authRoutes");
 const taskRoutes = require("./routes/taskRoutes");
 const app = express();
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    "http://localhost:5173",
+    "https://task-flow1234.netlify.app"
+  ]
+}));
 app.use(express.json());
 app.use("/auth", authRoutes);
 app.use("/tasks", taskRoutes);
