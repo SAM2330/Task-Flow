@@ -50,8 +50,8 @@ task-flow/
 │ └── server.js
 
 🌐 Deployment
-Frontend: Netlify / Vercel
-Backend: Render / Railway
+Frontend: Netlify 
+Backend: Render 
 Database: MongoDB Atlas
 
 👨‍💻 Author
